@@ -54,14 +54,14 @@ func _ready() -> void:
 	#或者_input 函数 注意他们_小下划线 
 	#这是为了表明他们不是由我们激活调用的，而是引擎本身激活调用的
 	#让我们制作一个函数 实际一点一也不难
-	#func	Mingcheng （）	
-		#我们可以向上跳跃
-		#我们可以播放音乐
-		#我们可以添加向上的力 等等等等
-		#现在我们打印一个字 print("JUMP")  
+func	Mingcheng （）	
+	我们可以向上跳跃
+	我们可以播放音乐
+	我们可以添加向上的力 等等等等
+	现在我们打印一个字 print("JUMP")  
 	#但目前没有任何的东西能触发 或者调用 我们创建的函数
 	#我们可以用系统自带的函数来调用这个函数 比如 用_input 我们设置每次按下空格就来调用 Mingcheng函数
-	#func _input(event: InputEvent) -> void:
+func _input(event: InputEvent) -> void:
 		#if event.is_action_pressed("my_action"):
 		#	Mingcheng()
 	#如果我们按下空格键就会执行_input 函数里面的内容 来调用 我们创建的函数 Mingcheng
@@ -70,40 +70,40 @@ func _ready() -> void:
 	#在代码中我们将函数的输入 称之为 参数 。我们将输出称之为 返回值
 	#因此 让我们创建将两个数字相加的函数 func add()
 	
-	#func _ready() -> void:
-	#	add(1,2)
-	#
-	#func add(num1,num2):
-	#	var result  = num1 + num2
-	#	prin(result)
+func _ready() -> void:
+	add(1,2)
+
+func add(num1,num2):
+	var result  = num1 + num2
+	prin(result)
 	#当_ready函数运行时调用我们创建的 add函数 并且参数为 1,2 那末add函数运行 把1和2相加后赋予给了result然后打印result结果为3
 	#当前函数并不返回结果只是打印结果 例如一个计算机 我们给他值他就会做加法运算
 	#同时意味虽然我们在_ready中调用了该函数却并没有返回计算记过
 	#为了返回结果我们改变代码print 为 return
-	#func _ready() -> void:
-	#	var Jieshou = add(1,2)
-	#
-	#func add(num1,num2):
-	#	var result  = num1 + num2
-	#	return result
+func _ready() -> void:
+	var Jieshou = add(1,2)
+
+func add(num1,num2):
+	var result  = num1 + num2
+	return result
 	#运行自动调用 _ready() 函数 _ready 调用add函数 add函数计算然后返回结果result 赋值给 Jieshou
 	#就像声明变量时一样，我们也可以	定义函数的参数和返回值的类型以明确函数确实用来处理数字的
-	#func _ready() -> void:
-	#	var Jieshou = add(1,2)
-	#
-	#func add(num1:int,num2:int)-> int :  #num1:int 指定参数类型int整数  -> int 表示返回值类型 int
-	#	var result  = num1 + num2
-	#	return result
+func _ready() -> void:
+	var Jieshou = add(1,2)
+
+func add(num1:int,num2:int)-> int :  #num1:int 指定参数类型int整数  -> int 表示返回值类型 int
+	var result  = num1 + num2
+	return result
 #随机数：
 #获取随机数非常简单 randf() 给出0-1之间的随机数它非常适合为代码分配概率
 #假设我们正在决定给予什么战力品给玩家，我们想让战利品更稀有
 #在这种情况下我们可以创建一个变量将其设置为等于 randf()
-#func _ready() -> void:
-#	var roll = randf()
-#	if roll <= 0.8 :	#判断roll是否有0.8以上 ，我们有八成的概率 给玩家分配一个常见的物品
-#		print("普通物品")
-#	else:
-#		print("稀有物品")  我们有20的概率打印稀有物品
+func _ready() -> void:
+	var roll = randf()
+	if roll <= 0.8 :	#判断roll是否有0.8以上 ，我们有八成的概率 给玩家分配一个常见的物品
+		print("普通物品")
+	else:
+		print("稀有物品")  我们有20的概率打印稀有物品
 #如果我们运行游戏大概率打印一个普通物品，运行多次 我们最终会得到稀有物品的打印
 #同时我们可以使用 randf_range() 和 randi_range() 来得到一个指定区域内的随机整数或小数
 #比如说给一个角色生成它的随机身高 我们可以用
