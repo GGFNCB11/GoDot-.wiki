@@ -134,7 +134,9 @@ extends Node
 #同时我们可以使用 randf_range() 和 randi_range() 来得到一个指定区域内的随机整数或小数  
 #比如说给一个角色生成它的随机身高 我们可以用  
 
+    func ready() -> void:
+        var ShenGao = randi_range(140,210)#身高随机最小值 140 最大值210
+        print("当前身高为" + str(ShenGao)
+	
+	
 
-	
-	
-***
